@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="main">
+            <div class="tag-logo">
+                <h1>Trello</h1>
+                <p>Please sign up</p>
+            </div>
+            <div class="main-input">
+                <form id="form">
+                    <label for="email-input"></label>
+                    <input type="email" id="email-input" placeholder="Email address" required ><br>
+                    <label for="Username-input"></label>
+                    <input type="text" id="Username-input" placeholder="Username" required><br>
+                    <label for="password-input"></label>
+                    <input type="password" id="password-input" placeholder="password"required>
+                    <p id="message" style="color:red; font-size:14px; margin-top:8px;"></p>
+                    <p>Already have an account, <a href="./login.html">click here !</a></p>
+                    <button type="submit" onclick="signUp(event)">Sign up</button>
+                </form>
+            </div>
+            <span> &copy;2025-Rikei Education</span>
+        </div>
+
+    </div>
+
+        <script src="./main.js"></script>
+
+</body>
+
+</html>
